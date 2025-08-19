@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour hassounds="1" start="node21" appversion="7.1.9" apprev="20995">
+  <panorama id="node21">
+    <input height="2048" levelbias="0.400" leveltilesize="510" overlap="1" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="2048" levelbiashidpi="1.000">
+      <level width="2048" height="2048" preload="0" predecode="0"/>
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" pan="0" fov="100" tilt="0"/>
+      <flyin projection="9" pan="0" fov="170" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fov="140" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata datetime="" longitude="" copyright="" info="" author="" tags="ProgramFiles" heading="0" description="" title="Acceso Roof Garden" customnodeid="" nodeid="node21" source="" latitude="" comment=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label textalpha="1" height="20" background="1" enabled="1" borderalpha="1" border="1" borderradius="1" backgroundcolor="0xffffff" width="180" backgroundalpha="1" wordwrap="1" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot url="{node14}" target="-94.8/-3.2/100.0" skinid="ht_node" id="Point01" pan="-311.58" description="" title="Ludoteca Infantil" tilt="-0.89"/>
+      <hotspot url="{node16}" target="-101.9/-1.3/100.0" skinid="ht_node" id="Point02" pan="-190.47" description="" title="Sala de TV - Common Kitchen" tilt="1.3"/>
+    </hotspots>
+    <media>
+      <sound id="Element01" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-8.250" tiltsize="10.000" pan="-311.550" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+      <sound id="Element02" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-6.100" tiltsize="10.000" pan="-190.740" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" zoomoutpause="1" enabled="1" blendtime="1" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" softedge="0" zoomin="7" blendcolor="0x000000" zoomspeed="2" zoomfov="40"/>
+    <autorotate delay="5.00" enabled="1" startloaded="0" returntohorizon="0.000" speed="0.100" nodedelay="45.00" noderandom="0" horizonfromdefview="0" useanimation="0" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control rubberband="0" lockedmouse="0" dblclickfullscreen="0" hideabout="0" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" lockedkeyboard="0" sensitivity="8"/>
+    <vr skinbuttonposition="0" toggleskinbutton="0" defaulthsscale="100"/>
+  </panorama>
+  <panorama id="node14">
+    <input height="2048" levelbias="0.400" leveltilesize="510" overlap="1" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="2048" levelbiashidpi="1.000">
+      <level width="2048" height="2048" preload="0" predecode="0"/>
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" pan="0" fov="100" tilt="0"/>
+      <flyin projection="9" pan="0" fov="170" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fov="140" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata datetime="" longitude="" copyright="" info="" author="" tags="Para360" heading="0" description="" title="Ludoteca" customnodeid="" nodeid="node14" source="" latitude="" comment=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label textalpha="1" height="20" background="1" enabled="1" borderalpha="1" border="1" borderradius="1" backgroundcolor="0xffffff" width="180" backgroundalpha="1" wordwrap="1" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot url="{node21}" skinid="ht_node" id="Point01" description="" distance="2" title="Roof Garden" tilt="0.09" target="-91.4/1.2/100.0" pan="-149.33"/>
+    </hotspots>
+    <media>
+      <sound id="Element01" loop="0" field="90.000" level="1.000" nodechangekeep="1" pansize="10.000" tilt="-7.330" tiltsize="10.000" pan="-149.530" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" zoomoutpause="1" enabled="1" blendtime="1" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" softedge="0" zoomin="7" blendcolor="0x000000" zoomspeed="2" zoomfov="40"/>
+    <autorotate delay="5.00" enabled="1" startloaded="0" returntohorizon="0.000" speed="0.100" nodedelay="45.00" noderandom="0" horizonfromdefview="0" useanimation="0" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control rubberband="0" lockedmouse="0" dblclickfullscreen="0" hideabout="0" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" lockedkeyboard="0" sensitivity="8"/>
+    <vr skinbuttonposition="0" toggleskinbutton="0" defaulthsscale="100"/>
+  </panorama>
+  <panorama id="node16">
+    <input height="2048" levelbias="0.400" leveltilesize="510" overlap="1" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="2048" levelbiashidpi="1.000">
+      <level width="2048" height="2048" preload="0" predecode="0"/>
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" pan="0" fov="100" tilt="0"/>
+      <flyin projection="9" pan="0" fov="170" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fov="140" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata datetime="" longitude="" copyright="" info="" author="" tags="Para360" heading="0" description="" title="Sala de TV - Common Kitchen" customnodeid="" nodeid="node16" source="" latitude="" comment=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label textalpha="1" height="20" background="1" enabled="1" borderalpha="1" border="1" borderradius="1" backgroundcolor="0xffffff" width="180" backgroundalpha="1" wordwrap="1" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot url="{node12}" skinid="ht_node" id="Point02" description="" distance="2" title="Common Kitchen - Exterior" tilt="2.04" target="-76.2/1.7/100.0" pan="-137.62"/>
+      <hotspot url="{node21}" target="-91.5/-3.1/100.0" skinid="ht_node" id="Point01" pan="-289.97" description="" title="Acceso Roof Garden" tilt="-3.34"/>
+    </hotspots>
+    <media>
+      <sound id="Element01" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-10.420" tiltsize="10.000" pan="-289.970" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+      <sound id="Element02" loop="0" field="90.000" level="1.000" nodechangekeep="1" pansize="10.000" tilt="-5.220" tiltsize="10.000" pan="-137.620" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" zoomoutpause="1" enabled="1" blendtime="1" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" softedge="0" zoomin="7" blendcolor="0x000000" zoomspeed="2" zoomfov="40"/>
+    <autorotate delay="5.00" enabled="1" startloaded="0" returntohorizon="0.000" speed="0.100" nodedelay="45.00" noderandom="0" horizonfromdefview="0" useanimation="0" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control rubberband="0" lockedmouse="0" dblclickfullscreen="0" hideabout="0" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" lockedkeyboard="0" sensitivity="8"/>
+    <vr skinbuttonposition="0" toggleskinbutton="0" defaulthsscale="100"/>
+  </panorama>
+  <panorama id="node12">
+    <input height="2048" levelbias="0.400" leveltilesize="510" overlap="1" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="2048" levelbiashidpi="1.000">
+      <level width="2048" height="2048" preload="0" predecode="0"/>
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" pan="0" fov="100" tilt="0"/>
+      <flyin projection="9" pan="0" fov="170" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fov="140" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata datetime="14/08/2025 12:22 p. m." longitude="" copyright="" info="" author="" tags="Para360" heading="0" description="" title="Common Kitchen" customnodeid="" nodeid="node12" source="" latitude="" comment=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label textalpha="1" height="20" background="1" enabled="1" borderalpha="1" border="1" borderradius="1" backgroundcolor="0xffffff" width="180" backgroundalpha="1" wordwrap="1" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot url="{node16}" skinid="ht_node" id="Point01" description="" distance="2" title="Common Kitchen - Interior" tilt="-0.94" target="6.6/-3.3/100.0" pan="-282.57"/>
+      <hotspot url="{node20}" target="-129.7/-0.5/100.0" skinid="ht_node" id="Point02" pan="-22.78" description="" title="Roof Garden" tilt="8.14"/>
+    </hotspots>
+    <media>
+      <sound id="Element01" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-8.510" tiltsize="10.000" pan="-282.570" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+      <sound id="Element02" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="0.910" tiltsize="10.000" pan="-22.970" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" zoomoutpause="1" enabled="1" blendtime="1" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" softedge="0" zoomin="7" blendcolor="0x000000" zoomspeed="2" zoomfov="40"/>
+    <autorotate delay="5.00" enabled="1" startloaded="0" returntohorizon="0.000" speed="0.100" nodedelay="45.00" noderandom="0" horizonfromdefview="0" useanimation="0" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control rubberband="0" lockedmouse="0" dblclickfullscreen="0" hideabout="0" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" lockedkeyboard="0" sensitivity="8"/>
+    <vr skinbuttonposition="0" toggleskinbutton="0" defaulthsscale="100"/>
+  </panorama>
+  <panorama id="node20">
+    <input height="2048" levelbias="0.400" leveltilesize="510" overlap="1" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="2048" levelbiashidpi="1.000">
+      <level width="2048" height="2048" preload="0" predecode="0"/>
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" pan="0" fov="100" tilt="0"/>
+      <flyin projection="4" pan="0" fov="170" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fov="140" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata datetime="14/08/2025 12:20 p. m." longitude="" copyright="" info="" author="" tags="Para360" heading="0" description="" title="Roof Garden - Asadores 1" customnodeid="" nodeid="node20" source="" latitude="" comment=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label textalpha="1" height="20" background="1" enabled="1" borderalpha="1" border="1" borderradius="1" backgroundcolor="0xffffff" width="180" backgroundalpha="1" wordwrap="1" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot url="{node23}" skinid="ht_node" id="Point02" description="" distance="2" title="Roof Garden - Asadores 2" tilt="1.1" target="0.0/0.0/100.0" pan="-353.36"/>
+      <hotspot url="{node12}" target="-77.5/-0.3/100.0" skinid="ht_node" id="Point01" pan="-236.12" description="" title="Common Kitchen" tilt="5.56"/>
+    </hotspots>
+    <media>
+      <sound id="Element01" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-1.770" tiltsize="10.000" pan="-236.020" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+      <sound id="Element02" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-6.020" tiltsize="10.000" pan="-353.420" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" zoomoutpause="1" enabled="1" blendtime="1" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" softedge="0" zoomin="7" blendcolor="0x000000" zoomspeed="2" zoomfov="40"/>
+    <autorotate delay="5.00" enabled="1" startloaded="0" returntohorizon="0.000" speed="0.100" nodedelay="45.00" noderandom="0" horizonfromdefview="0" useanimation="0" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control rubberband="0" lockedmouse="0" dblclickfullscreen="0" hideabout="0" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" lockedkeyboard="0" sensitivity="8"/>
+    <vr skinbuttonposition="0" toggleskinbutton="0" defaulthsscale="100"/>
+  </panorama>
+  <panorama id="node23">
+    <input height="2048" levelbias="0.400" leveltilesize="510" overlap="1" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="2048" levelbiashidpi="1.000">
+      <level width="2048" height="2048" preload="0" predecode="0"/>
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" pan="0" fov="100" tilt="0"/>
+      <flyin projection="9" pan="0" fov="170" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fov="140" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata datetime="" longitude="" copyright="" info="" author="" tags="ProgramFiles" heading="0" description="" title="Roof Garden - Asadores 2" customnodeid="" nodeid="node23" source="" latitude="" comment=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label textalpha="1" height="20" background="1" enabled="1" borderalpha="1" border="1" borderradius="1" backgroundcolor="0xffffff" width="180" backgroundalpha="1" wordwrap="1" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot url="{node20}" target="0.0/0.0/100.0" skinid="ht_node" id="Point01" pan="-191.58" description="" title="Roof Garden - Asadores 1" tilt="-4.44"/>
+      <hotspot url="{node22}" target="" skinid="ht_node" id="Point02" pan="-14.41" description="" title="Gimnasio" tilt="0.32"/>
+    </hotspots>
+    <media>
+      <sound id="Element01" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-11.360" tiltsize="10.000" pan="-191.540" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+      <sound id="Element02" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-6.810" tiltsize="10.000" pan="-14.700" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" zoomoutpause="1" enabled="1" blendtime="1" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" softedge="0" zoomin="7" blendcolor="0x000000" zoomspeed="2" zoomfov="40"/>
+    <autorotate delay="5.00" enabled="1" startloaded="0" returntohorizon="0.000" speed="0.100" nodedelay="45.00" noderandom="0" horizonfromdefview="0" useanimation="0" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control rubberband="0" lockedmouse="0" dblclickfullscreen="0" hideabout="0" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" lockedkeyboard="0" sensitivity="8"/>
+    <vr skinbuttonposition="0" toggleskinbutton="0" defaulthsscale="100"/>
+  </panorama>
+  <panorama id="node22">
+    <input height="2048" levelbias="0.400" leveltilesize="510" overlap="1" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="2048" levelbiashidpi="1.000">
+      <level width="2048" height="2048" preload="0" predecode="0"/>
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" pan="0" fov="100" tilt="0"/>
+      <flyin projection="9" pan="0" fov="170" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fov="140" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata datetime="" longitude="" copyright="" info="" author="" tags="ProgramFiles" heading="0" description="" title="Gimnasio" customnodeid="" nodeid="node22" source="" latitude="" comment=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label textalpha="1" height="20" background="1" enabled="1" borderalpha="1" border="1" borderradius="1" backgroundcolor="0xffffff" width="180" backgroundalpha="1" wordwrap="1" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot url="{node24}" target="0.0/0.0/100.0" skinid="ht_node" id="Point01" pan="-353.05" description="" title="Yoga - Aire Libre" tilt="0.62"/>
+      <hotspot url="{node23}" target="3.9/0.2/100.0" skinid="ht_node" id="Point02" pan="-193.63" description="" title="Roof Garden - Asadores 2" tilt="0.69"/>
+    </hotspots>
+    <media>
+      <sound id="Element01" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-6.510" tiltsize="10.000" pan="-353.050" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+      <sound id="Element02" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-6.590" tiltsize="10.000" pan="-193.780" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" zoomoutpause="1" enabled="1" blendtime="1" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" softedge="0" zoomin="7" blendcolor="0x000000" zoomspeed="2" zoomfov="40"/>
+    <autorotate delay="5.00" enabled="1" startloaded="0" returntohorizon="0.000" speed="0.100" nodedelay="45.00" noderandom="0" horizonfromdefview="0" useanimation="0" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control rubberband="0" lockedmouse="0" dblclickfullscreen="0" hideabout="0" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" lockedkeyboard="0" sensitivity="8"/>
+    <vr skinbuttonposition="0" toggleskinbutton="0" defaulthsscale="100"/>
+  </panorama>
+  <panorama id="node24">
+    <input height="2048" levelbias="0.400" leveltilesize="510" overlap="1" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="2048" levelbiashidpi="1.000">
+      <level width="2048" height="2048" preload="0" predecode="0"/>
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" pan="0" fov="100" tilt="0"/>
+      <flyin projection="9" pan="0" fov="170" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fov="140" scaletofit="1" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata datetime="" longitude="" copyright="" info="" author="" tags="ProgramFiles" heading="0" description="" title="Yoga - Aire Libre" customnodeid="" nodeid="node24" source="" latitude="" comment=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label textalpha="1" height="20" background="1" enabled="1" borderalpha="1" border="1" borderradius="1" backgroundcolor="0xffffff" width="180" backgroundalpha="1" wordwrap="1" bordercolor="0x000000" textcolor="0x000000"/>
+      <polystyle backgroundcolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot url="{node22}" target="-152.1/6.6/100.0" skinid="ht_node" id="Point01" pan="-187.75" description="" title="Gimnasio" tilt="2.23"/>
+    </hotspots>
+    <media>
+      <sound id="Element01" loop="0" field="90.000" level="1.000" nodechangekeep="0" pansize="10.000" tilt="-5.310" tiltsize="10.000" pan="-187.680" startmutedmobile="0" mode="2" ambientlevel="0.000">
+        <source url="media/Efecto de Sonido - Ambiente de Selva Tropical -2.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" zoomoutpause="1" enabled="1" blendtime="1" type="mesh" zoomafterinfov="140" zoomafteroutfov="40" softedge="0" zoomin="7" blendcolor="0x000000" zoomspeed="2" zoomfov="40"/>
+    <autorotate delay="5.00" enabled="1" startloaded="0" returntohorizon="0.000" speed="0.100" nodedelay="45.00" noderandom="0" horizonfromdefview="0" useanimation="0" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control rubberband="0" lockedmouse="0" dblclickfullscreen="0" hideabout="0" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" zoomcentercursor="1" invertwheel="0" invertcontrol="1" lockedkeyboard="0" sensitivity="8"/>
+    <vr skinbuttonposition="0" toggleskinbutton="0" defaulthsscale="100"/>
+  </panorama>
+  <masternode>
+    <userdata copyright="Dakab Grupo Inmobiliario" author="Dakab Grupo Inmobiliario" tags="" description="Desarrollo Inmobiliario " title="Living Pedregal  Torres B y C" comment=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map zoomlevels="1" id="FloorPlan01" height="6437" transparent="0" tileformat="jpg" type="file" title="" width="7849" crispedges="0" floorplannorth="0" index="0" bgcolor="rgba(255, 255, 255, 1)"/>
+</tour>
